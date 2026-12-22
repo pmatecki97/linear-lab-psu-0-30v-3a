@@ -1,0 +1,32 @@
+# KiCad temporary, backup & local files
+*.lck
+~*
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.bak
+*.bck
+*.000
+
+# LTspice simulation output & logs
+*.raw
+*.op.raw
+*.log
+*.fft
+*.net
+
+# LaTeX source & build artifacts
+*.tex
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
