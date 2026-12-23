@@ -85,6 +85,12 @@ Defects identified during initial `Rev 1.0` bench bring-up were patched on the p
 ├── .gitignore
 ├── LICENSE
 └── README.md
+```
+## Documentation Links
+
+* [Electrical Schematic (Rev 1.1)](docs/schematic_rev1_1.pdf)
+* [Bill of Materials & Analytical Design Calculations](docs/bom_and_calculations.pdf)
+* [Simulation & Hardware Verification Report](docs/verification_report.pdf)
 
 ---
 
