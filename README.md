@@ -10,7 +10,7 @@ A fully documented, bench-verified **0–30 V / 0–3 A** linear laboratory powe
 
 | 3D PCB Render (Rev 1.1) | Bench Test — CV Mode | Bench Test — CC Mode |
 | :---: | :---: | :---: |
-| ![3D PCB Render](media/pcb_3d_render.png) | ![Prototype CV](media/prototype_cv.jpg) | ![Prototype CC](media/prototype_cc.jpg) |
+| ![3D PCB Render](media/pcb_3d_top_rev1_1.png) | ![Prototype CV](media/prototype_cv.png) | ![Prototype CC](media/prototype_cc.png) |
 
 ---
 
@@ -27,6 +27,14 @@ A fully documented, bench-verified **0–30 V / 0–3 A** linear laboratory powe
 
 ---
 
+## Schematic Overview (Rev 1.1)
+
+![Electrical Schematic Rev 1.1](media/schematic_rev1_1.png)
+
+*(Full vector PDF available in [`docs/schematic_rev1_1.pdf`](docs/schematic_rev1_1.pdf).)*
+
+---
+
 ## Verification Summary: Theory vs. LTspice vs. Bench
 
 | Parameter | Analytical | LTspice (Rev 1.1) | Bench Prototype (DMM) | Notes |
@@ -36,7 +44,7 @@ A fully documented, bench-verified **0–30 V / 0–3 A** linear laboratory powe
 | Negative Rail ($V_{\text{EE}}$) | `-5.10 V` | `-5.10 V` | `-5.15 V` | `D7` Zener tolerance |
 | Auxiliary Meter Rail ($V_{\text{AUX}}$) | `+10.00 V` | — | `+10.05 V` | External `XL7015` buck |
 | Buffered Reference ($V_{\text{ref}}$) | `10.20 V` | `10.20 V` | `10.00 V` | Exact `2.00×` gain |
-| Output Voltage Range ($V_{\min}$–$V_{\max}$) | `0.00–31.3 V` | `<0.01–31.2 V` | `0.003–30.88 V` | True zero via `-5.1 V` rail |
+| Output Voltage Range ($V_{\min} - V_{\max}$) | `0.00–31.3 V` | `<0.01–31.2 V` | `0.003–30.88 V` | True zero via `-5.1 V` rail |
 | Bus Under Load ($V_{C1}$ @ `1.72 A`) | `~29.8 V` | `29.46 V` avg | `30.64 V` | `2.48 Vpp` 100 Hz ripple |
 | CV Output Ripple (@ `1.74 A`) | `< 1 mVpp` | `0.12 mVpp` | — | `~86 dB` PSRR |
 | Load Transient (`0.1 A ↔ 1.6 A`) | Stable | `-190 / +210 mV` | — | Critically damped, no ringing |
@@ -73,7 +81,7 @@ Defects identified during initial `Rev 1.0` bench bring-up were patched on the p
 ├── simulation/
 │   ├── lab_psu_0_30v.asc           # LTspice Rev 1.1 simulation schematic
 │   └── waveforms/                  # 4 test plots (CV ripple, CV->CC, transient, Q3 power)
-├── media/                          # 3D PCB render & physical prototype photos (CV/CC)
+├── media/                          # 3D PCB render, schematic & prototype photos (CV/CC)
 ├── .gitignore
 ├── LICENSE
 └── README.md
