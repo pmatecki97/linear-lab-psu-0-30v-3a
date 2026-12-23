@@ -4,7 +4,7 @@
 ![KiCad](https://img.shields.io/badge/KiCad-10.0-informational)
 ![LTspice](https://img.shields.io/badge/Simulation-LTspice-orange)
 ![DRC](https://img.shields.io/badge/ERC%20%2F%20DRC-0%20Errors-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-CERN--OHL--P--2.0-green)
 
 A fully documented, bench-verified **0–30 V / 0–3 A** linear laboratory power supply with independent Constant Voltage (CV) and Constant Current (CC) regulation loops. Designed from first principles in **KiCad 10**, verified in **LTspice**, and validated against physical prototype measurements.
 
@@ -85,3 +85,9 @@ Defects identified during initial `Rev 1.0` bench bring-up were patched on the p
 ├── .gitignore
 ├── LICENSE
 └── README.md
+
+---
+
+## License
+
+This hardware project is released under the **CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0)** — see the [LICENSE](LICENSE) file for details.
